@@ -13,4 +13,22 @@ class Campaign extends Model
         'collected_donation',
         'deadline'
     ];
+
+    // Relasi One-to-One
+    public function account()
+    {
+        return $this->hasOne(CampaignAccount::class);
+    }
+
+    // Relasi One-to-Many
+    public function donations()
+    {
+        return $this->hasMany(Donation::class);
+    }
+
+    // Relasi Many-to-Many (Pivot)
+    public function categories()
+    {
+        return $this->belongsToMany(Category::class, 'campaign_category');
+    }
 }
