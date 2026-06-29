@@ -13,7 +13,6 @@ class FeedSeeder extends Seeder
      */
     public function run(): void
     {
-        // Menghasilkan 500 data kampanye sosial sekaligus secara otomatis
         Feed::factory()->count(500)->create();
     }
 }

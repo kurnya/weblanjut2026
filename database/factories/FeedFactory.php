@@ -20,10 +20,11 @@ class FeedFactory extends Factory
     public function definition(): array
     {
         return [
-            'title' => $this->faker->sentence(4), // Menghasilkan judul 4 kata
-            'statusFeed' => $this->faker->paragraph(3), // Deskripsi 3 paragraf
-            'likeFeed' => $this->faker->numberBetween(5, 100) * 100, // Like 500 - 10 Rb
+            'title' => $this->faker->sentence(4),
+            'statusFeed' => $this->faker->paragraph(3),
+            'likeFeed' => $this->faker->numberBetween(5, 100) * 100,
             'created_at' => $this->faker->dateTimeBetween('-1 months', 'now'),
         ];
     }
+
 }
